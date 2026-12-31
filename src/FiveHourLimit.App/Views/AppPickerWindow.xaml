@@ -1,0 +1,76 @@
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<!-- Copyright (C) 2026 Avenywx -->
+
+<Window x:Class="FiveHourLimit.App.Views.AppPickerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:loc="clr-namespace:FiveHourLimit.App.Localization"
+        Style="{StaticResource Win10DialogWindow}"
+        Title="{loc:Tr Picker.ChooseApp}"
+        Width="440"
+        Height="380"
+        ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <Border Style="{StaticResource DialogSurface}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition />
+                </Grid.RowDefinitions>
+
+                <TextBlock Text="{loc:Tr Picker.ChooseApp}" Style="{StaticResource DialogTitle}" Margin="0,0,0,14" />
+
+                <ListBox x:Name="AppList"
+                         Grid.Row="1"
+                         ItemsSource="{Binding Apps}"
+                         ItemContainerStyle="{StaticResource PickerRow}"
+                         Background="{DynamicResource InputBrush}"
+                         BorderBrush="{DynamicResource ControlBorderBrush}"
+                         BorderThickness="2"
+                         HorizontalContentAlignment="Stretch"
+                         MouseDoubleClick="OnListDoubleClick">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition />
+                                </Grid.ColumnDefinitions>
+                                <Image Source="{Binding Icon}"
+                                       Width="24"
+                                       Height="24"
+                                       VerticalAlignment="Center"
+                                       RenderOptions.BitmapScalingMode="HighQuality" />
+                                <StackPanel Grid.Column="1" Margin="10,0,0,0">
+                                    <TextBlock Text="{Binding DisplayName}" TextTrimming="CharacterEllipsis" />
+                                    <TextBlock Text="{Binding ExeName}" Style="{StaticResource CaptionText}" />
+                                </StackPanel>
+                            </Grid>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </Grid>
+        </Border>
+
+        <Border Grid.Row="1" Style="{StaticResource DialogFooter}">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button Content="{loc:Tr Common.Select}"
+                        MinWidth="100"
+                        Margin="0,0,10,0"
+                        Style="{StaticResource PrimaryButton}"
+                        Click="OnSelect"
+                        IsDefault="True" />
+                <Button Content="{loc:Tr Common.Cancel}"
+                        MinWidth="100"
+                        Click="OnCancel"
+                        IsCancel="True" />
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

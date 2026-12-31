@@ -1,0 +1,31 @@
+Selfpact — third-party notices
+Selfpact — 第三方组件声明
+
+This software is licensed under the GNU General Public License v3.0 only (see LICENSE).
+本软件以 GNU 通用公共许可证第 3 版授权（见 LICENSE）。
+
+It includes the following third-party components. Full license texts are in the "licenses" folder next to the executable.
+本软件包含以下第三方组件，许可证全文见可执行文件旁的 licenses 文件夹。
+
+.NET runtime and Windows Presentation Foundation
+  Copyright (c) .NET Foundation and Contributors
+  MIT License — licenses/dotnet-runtime-MIT.txt
+
+Microsoft.Data.Sqlite
+  Copyright (c) Microsoft Corporation. All rights reserved.
+  MIT License — licenses/dotnet-runtime-MIT.txt
+
+System.Security.Cryptography.ProtectedData
+  Copyright (c) Microsoft Corporation. All rights reserved.
+  MIT License — licenses/dotnet-runtime-MIT.txt
+
+CommunityToolkit.Mvvm
+  Copyright (c) .NET Foundation and Contributors
+  MIT License — licenses/CommunityToolkit.Mvvm-MIT.md
+
+SQLitePCLRaw (bundled with Microsoft.Data.Sqlite)
+  Copyright 2014-2024 SourceGear, LLC (author: Eric Sink)
+  Apache License 2.0 — licenses/Apache-2.0.txt
+
+SQLite (bundled with Microsoft.Data.Sqlite)
+  Public domain

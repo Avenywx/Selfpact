@@ -1,0 +1,649 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<!-- Copyright (C) 2026 Avenywx -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <data name="Common.Ok" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Common.Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="Common.Delete" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="Common.Remove" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="Common.Select" xml:space="preserve">
+    <value>选择</value>
+  </data>
+  <data name="Common.Saved" xml:space="preserve">
+    <value>已保存。</value>
+  </data>
+  <data name="Switch.On" xml:space="preserve">
+    <value>开</value>
+  </data>
+  <data name="Switch.Off" xml:space="preserve">
+    <value>关</value>
+  </data>
+
+  <data name="Nav.Rules" xml:space="preserve">
+    <value>规则</value>
+  </data>
+  <data name="Nav.Settings" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="Tray.Open" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="Tray.Exit" xml:space="preserve">
+    <value>退出</value>
+  </data>
+
+  <data name="Duration.Minutes" xml:space="preserve">
+    <value>{0} 分钟</value>
+  </data>
+  <data name="Duration.Hours" xml:space="preserve">
+    <value>{0} 小时</value>
+  </data>
+  <data name="Duration.HoursMinutes" xml:space="preserve">
+    <value>{0} 小时 {1} 分钟</value>
+  </data>
+
+  <data name="RuleType.sliding-window" xml:space="preserve">
+    <value>滑动窗口配额</value>
+  </data>
+  <data name="RuleType.fixed-slot" xml:space="preserve">
+    <value>固定时段配额</value>
+  </data>
+  <data name="RuleType.block-period" xml:space="preserve">
+    <value>禁用时段</value>
+  </data>
+  <data name="RuleType.daily-cap" xml:space="preserve">
+    <value>每日上限</value>
+  </data>
+
+  <data name="Param.SlidingWindow" xml:space="preserve">
+    <value>任意连续 {0} 内最多 {1}</value>
+  </data>
+  <data name="Param.FixedSlot" xml:space="preserve">
+    <value>从 {1} 起每 {0} 一段，每段最多 {2}</value>
+  </data>
+  <data name="Param.BlockPeriod" xml:space="preserve">
+    <value>{0}–{1} 禁用</value>
+  </data>
+  <data name="Param.DailyCap" xml:space="preserve">
+    <value>每天最多 {0}</value>
+  </data>
+
+  <data name="Field.windowMinutes" xml:space="preserve">
+    <value>窗口长度</value>
+  </data>
+  <data name="Field.quotaMinutes" xml:space="preserve">
+    <value>配额</value>
+  </data>
+  <data name="Field.slotMinutes" xml:space="preserve">
+    <value>片段长度</value>
+  </data>
+  <data name="Field.alignMinute" xml:space="preserve">
+    <value>对齐起点</value>
+  </data>
+  <data name="Field.startMinute" xml:space="preserve">
+    <value>开始</value>
+  </data>
+  <data name="Field.endMinute" xml:space="preserve">
+    <value>结束</value>
+  </data>
+
+  <data name="Validation.NoApps" xml:space="preserve">
+    <value>请至少选择一个软件。</value>
+  </data>
+  <data name="Validation.BadApp" xml:space="preserve">
+    <value>“{0}”不是有效的 exe 文件名。</value>
+  </data>
+  <data name="Validation.DuplicateApps" xml:space="preserve">
+    <value>同一个软件被列了两次。</value>
+  </data>
+  <data name="Validation.UnknownType" xml:space="preserve">
+    <value>未知的规则类型“{0}”。</value>
+  </data>
+  <data name="Validation.ParameterRange" xml:space="preserve">
+    <value>参数“{0}”必须在 {1} 到 {2} 之间。</value>
+  </data>
+  <data name="Validation.ReminderRange" xml:space="preserve">
+    <value>提醒提前量 {0} 必须在 1 到 1440 分钟之间。</value>
+  </data>
+  <data name="Validation.SlidingWindowQuota" xml:space="preserve">
+    <value>配额必须短于窗口长度。</value>
+  </data>
+  <data name="Validation.FixedSlotQuota" xml:space="preserve">
+    <value>配额不能超过片段长度。</value>
+  </data>
+  <data name="Validation.BlockPeriodEqual" xml:space="preserve">
+    <value>开始和结束时间不能相同。</value>
+  </data>
+
+  <data name="Rules.Title" xml:space="preserve">
+    <value>规则</value>
+  </data>
+  <data name="Rules.Summary" xml:space="preserve">
+    <value>{0} 条规则，{1} 条生效中</value>
+  </data>
+  <data name="Rules.Add" xml:space="preserve">
+    <value>添加规则</value>
+  </data>
+  <data name="Rules.ColumnApp" xml:space="preserve">
+    <value>软件</value>
+  </data>
+  <data name="Rules.ColumnRule" xml:space="preserve">
+    <value>规则</value>
+  </data>
+  <data name="Rules.ColumnUsage" xml:space="preserve">
+    <value>用量</value>
+  </data>
+  <data name="Rules.ColumnNext" xml:space="preserve">
+    <value>下次可用时间</value>
+  </data>
+  <data name="Rules.ColumnStatus" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="Rules.Delay" xml:space="preserve">
+    <value>延时</value>
+  </data>
+  <data name="Rules.Edit" xml:space="preserve">
+    <value>编辑</value>
+  </data>
+  <data name="Rules.Pause" xml:space="preserve">
+    <value>暂停</value>
+  </data>
+  <data name="Rules.Resume" xml:space="preserve">
+    <value>恢复</value>
+  </data>
+  <data name="Rules.ResetUsage" xml:space="preserve">
+    <value>重置用量</value>
+  </data>
+  <data name="Rules.ResetUsageHint" xml:space="preserve">
+    <value>仅将本条规则的用量清零，不影响其他规则，也不删除使用记录。</value>
+  </data>
+  <data name="Rules.SlidingTimelineHint" xml:space="preserve">
+    <value>左端：{0}前，右端：现在。填色部分表示软件在前台。</value>
+  </data>
+  <data name="Rules.Delete" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="Rules.Usage" xml:space="preserve">
+    <value>已用 {0}，剩余 {1}</value>
+  </data>
+  <data name="Rules.Now" xml:space="preserve">
+    <value>现在</value>
+  </data>
+  <data name="Rules.EmptyTitle" xml:space="preserve">
+    <value>还没有规则</value>
+  </data>
+  <data name="Rules.EmptyText" xml:space="preserve">
+    <value>添加一条规则，Selfpact 就会开始计算该软件处于前台的时间。</value>
+  </data>
+
+  <data name="Status.Paused" xml:space="preserve">
+    <value>已暂停</value>
+  </data>
+  <data name="Status.Delay" xml:space="preserve">
+    <value>延时中，剩 {0}</value>
+  </data>
+  <data name="Status.Exhausted" xml:space="preserve">
+    <value>额度已用尽</value>
+  </data>
+  <data name="Status.Blocked" xml:space="preserve">
+    <value>禁用时段</value>
+  </data>
+  <data name="Status.Active" xml:space="preserve">
+    <value>生效中</value>
+  </data>
+
+  <data name="Reminder.Quota" xml:space="preserve">
+    <value>{0}：额度还剩 {1} 分钟</value>
+  </data>
+  <data name="Reminder.Block" xml:space="preserve">
+    <value>{0}：{1} 分钟后进入禁用时段</value>
+  </data>
+  <data name="Kill.Quota" xml:space="preserve">
+    <value>额度已用尽，已结束进程</value>
+  </data>
+  <data name="Kill.Blocked" xml:space="preserve">
+    <value>当前为禁用时段，已结束进程</value>
+  </data>
+
+  <data name="Editor.AddTitle" xml:space="preserve">
+    <value>添加规则</value>
+  </data>
+  <data name="Editor.EditTitle" xml:space="preserve">
+    <value>编辑规则</value>
+  </data>
+  <data name="Editor.Apps" xml:space="preserve">
+    <value>软件</value>
+  </data>
+  <data name="Editor.NoApps" xml:space="preserve">
+    <value>还没有选择软件。</value>
+  </data>
+  <data name="Editor.PickRunning" xml:space="preserve">
+    <value>从运行中的程序选择</value>
+  </data>
+  <data name="Editor.Browse" xml:space="preserve">
+    <value>浏览 exe 文件</value>
+  </data>
+  <data name="Editor.Type" xml:space="preserve">
+    <value>规则类型</value>
+  </data>
+  <data name="Editor.Reminders" xml:space="preserve">
+    <value>提醒</value>
+  </data>
+  <data name="Editor.RemindersHint" xml:space="preserve">
+    <value>距离额度耗尽或禁用时段开始还有多少分钟时提醒，用逗号分隔。留空则不提醒。</value>
+  </data>
+  <data name="Editor.BadValue" xml:space="preserve">
+    <value>“{0}”不是有效的值。</value>
+  </data>
+  <data name="Editor.BadReminder" xml:space="preserve">
+    <value>“{0}”不是有效的分钟数。</value>
+  </data>
+  <data name="Editor.FileFilter" xml:space="preserve">
+    <value>应用程序 (*.exe)|*.exe</value>
+  </data>
+
+  <data name="Picker.Title" xml:space="preserve">
+    <value>运行中的程序</value>
+  </data>
+  <data name="Picker.Search" xml:space="preserve">
+    <value>按 exe 文件名或窗口标题搜索</value>
+  </data>
+  <data name="Picker.NoVisibleWindow" xml:space="preserve">
+    <value>无可见窗口</value>
+  </data>
+  <data name="Picker.ChooseApp" xml:space="preserve">
+    <value>延时用于哪个软件？</value>
+  </data>
+
+  <data name="Delete.Title" xml:space="preserve">
+    <value>删除这条规则？</value>
+  </data>
+  <data name="Delete.Message" xml:space="preserve">
+    <value>将删除 {0} 的规则。使用记录会保留。</value>
+  </data>
+
+  <data name="Delay.ChooseTitle" xml:space="preserve">
+    <value>申请延时</value>
+  </data>
+  <data name="Delay.Minutes" xml:space="preserve">
+    <value>延时时长</value>
+  </data>
+  <data name="Delay.GrantedTitle" xml:space="preserve">
+    <value>延时已获批</value>
+  </data>
+  <data name="Delay.Granted" xml:space="preserve">
+    <value>{0} 可以再使用 {1} 分钟，这段时间不计入它的任何规则。</value>
+  </data>
+
+  <data name="Protection.PasswordTitle" xml:space="preserve">
+    <value>需要密码</value>
+  </data>
+  <data name="Protection.AiTitle" xml:space="preserve">
+    <value>AI 审核</value>
+  </data>
+  <data name="Protection.AboutTo" xml:space="preserve">
+    <value>你正要</value>
+  </data>
+  <data name="Protection.Password" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="Protection.Reason" xml:space="preserve">
+    <value>理由</value>
+  </data>
+  <data name="Protection.Reviewing" xml:space="preserve">
+    <value>正在等待 AI 审核…</value>
+  </data>
+  <data name="Protection.Submit" xml:space="preserve">
+    <value>提交审核</value>
+  </data>
+  <data name="Protection.WrongPassword" xml:space="preserve">
+    <value>密码不正确。</value>
+  </data>
+  <data name="Protection.Failed" xml:space="preserve">
+    <value>校验未能完成：{0}</value>
+  </data>
+  <data name="Protection.Warning" xml:space="preserve">
+    <value>这一项不设保护时，其余保护随时都可能被关掉。</value>
+  </data>
+  <data name="Protection.Save" xml:space="preserve">
+    <value>保存保护设置</value>
+  </data>
+  <data name="Protection.PasswordSet" xml:space="preserve">
+    <value>已设置密码。</value>
+  </data>
+  <data name="Protection.PasswordNotSet" xml:space="preserve">
+    <value>尚未设置密码。</value>
+  </data>
+  <data name="Protection.SavedTitle" xml:space="preserve">
+    <value>保护设置已保存</value>
+  </data>
+  <data name="Protection.Saved" xml:space="preserve">
+    <value>保护设置已生效。</value>
+  </data>
+  <data name="Protection.Cooldown" xml:space="preserve">
+    <value>AI 上次拒绝了申请，请 {0} 后再试。</value>
+  </data>
+  <data name="Protection.Denied" xml:space="preserve">
+    <value>申请被拒绝。</value>
+  </data>
+
+  <data name="Password.Title" xml:space="preserve">
+    <value>请保存密码</value>
+  </data>
+  <data name="Password.Hint" xml:space="preserve">
+    <value>这个密码只显示这一次。它是完成受密码保护操作的唯一方式，丢失后无法找回。关闭前请把它存到安全的地方。</value>
+  </data>
+  <data name="Password.Copy" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="Password.Copied" xml:space="preserve">
+    <value>已复制</value>
+  </data>
+  <data name="Password.Saved" xml:space="preserve">
+    <value>我已保存这个密码</value>
+  </data>
+  <data name="Password.Regenerate" xml:space="preserve">
+    <value>重新生成</value>
+  </data>
+  <data name="Password.RegeneratePrompt" xml:space="preserve">
+    <value>输入当前密码以生成新密码</value>
+  </data>
+
+  <data name="Action.RequestDelay" xml:space="preserve">
+    <value>申请延时</value>
+  </data>
+  <data name="Action.TogglePause" xml:space="preserve">
+    <value>暂停规则</value>
+  </data>
+  <data name="Action.ResetUsage" xml:space="preserve">
+    <value>重置单条规则的用量</value>
+  </data>
+  <data name="Action.EditRules" xml:space="preserve">
+    <value>新增、修改、删除规则</value>
+  </data>
+  <data name="Action.ExitApp" xml:space="preserve">
+    <value>退出程序</value>
+  </data>
+  <data name="Action.EditProtection" xml:space="preserve">
+    <value>修改保护设置</value>
+  </data>
+
+  <data name="Level.None" xml:space="preserve">
+    <value>完全放开</value>
+  </data>
+  <data name="Level.Password" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="Level.AiReview" xml:space="preserve">
+    <value>AI 审核</value>
+  </data>
+
+  <data name="Ai.AddRule" xml:space="preserve">
+    <value>新增一条规则：{0}</value>
+  </data>
+  <data name="Ai.EditRule" xml:space="preserve">
+    <value>修改一条规则：{0}</value>
+  </data>
+  <data name="Ai.ResetUsage" xml:space="preserve">
+    <value>仅清零这条规则的已用时间，使其恢复全部配额：{0}</value>
+  </data>
+  <data name="Ai.DeleteRule" xml:space="preserve">
+    <value>删除一条规则：{0}</value>
+  </data>
+  <data name="Ai.Pause" xml:space="preserve">
+    <value>暂停对 {0} 的限制</value>
+  </data>
+  <data name="Ai.Resume" xml:space="preserve">
+    <value>恢复对 {0} 的限制</value>
+  </data>
+  <data name="Ai.Delay" xml:space="preserve">
+    <value>为 {0} 申请延时，绕过这条规则：{1}</value>
+  </data>
+  <data name="Ai.Exit" xml:space="preserve">
+    <value>退出程序，在再次启动之前所有限制都会停止</value>
+  </data>
+  <data name="Ai.EditProtection" xml:space="preserve">
+    <value>修改受保护操作及其保护级别</value>
+  </data>
+  <data name="Ai.Error.NotConfigured" xml:space="preserve">
+    <value>AI 审核尚未配置（需要填写供应商、模型和 API key）。</value>
+  </data>
+  <data name="Ai.Error.Http" xml:space="preserve">
+    <value>AI 供应商返回 HTTP {0}：{1}</value>
+  </data>
+  <data name="Ai.Error.BadResponse" xml:space="preserve">
+    <value>AI 供应商返回了无法识别的响应。</value>
+  </data>
+  <data name="Ai.Error.Parse" xml:space="preserve">
+    <value>AI 的回复无法解析，按拒绝处理。</value>
+  </data>
+  <data name="Ai.Error.Timeout" xml:space="preserve">
+    <value>AI 供应商超时未响应。</value>
+  </data>
+  <data name="Ai.Error.Network" xml:space="preserve">
+    <value>无法连接 AI 供应商：{0}</value>
+  </data>
+  <data name="Ai.Error.Unexpected" xml:space="preserve">
+    <value>AI 审核失败：{0}</value>
+  </data>
+
+  <data name="Settings.Title" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="Settings.Language" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="Settings.OsdEnabled" xml:space="preserve">
+    <value>显示游戏内提醒（OSD）</value>
+  </data>
+  <data name="Settings.OsdRelativeToWindow" xml:space="preserve">
+    <value>按应用窗口定位</value>
+  </data>
+  <data name="Settings.OsdHint" xml:space="preserve">
+    <value>默认按显示器定位，请把设置窗口移到游玩时使用的屏幕上再预览。按窗口定位时，位置随窗口大小变化。建议使用窗口化或无边框全屏。</value>
+  </data>
+  <data name="Settings.OsdSize" xml:space="preserve">
+    <value>文字大小</value>
+  </data>
+  <data name="Settings.OsdX" xml:space="preserve">
+    <value>横向位置（%）</value>
+  </data>
+  <data name="Settings.OsdY" xml:space="preserve">
+    <value>纵向位置（%）</value>
+  </data>
+  <data name="Settings.OsdPreview" xml:space="preserve">
+    <value>预览 OSD</value>
+  </data>
+  <data name="Settings.OsdInvalid" xml:space="preserve">
+    <value>请输入 {0} 到 {1} 之间的字号，以及 0 到 100 之间的位置。</value>
+  </data>
+  <data name="Settings.LanguageLabel" xml:space="preserve">
+    <value>界面语言</value>
+  </data>
+  <data name="Settings.Reminders" xml:space="preserve">
+    <value>提醒</value>
+  </data>
+  <data name="Settings.RemindersLabel" xml:space="preserve">
+    <value>新规则的默认提前提醒时间点</value>
+  </data>
+  <data name="Settings.RemindersHint" xml:space="preserve">
+    <value>距离额度耗尽或禁用时段开始还有多少分钟时提醒，用逗号分隔。</value>
+  </data>
+  <data name="Settings.BadReminders" xml:space="preserve">
+    <value>请填写 1 到 1440 之间的分钟数，用逗号分隔。</value>
+  </data>
+  <data name="Settings.Protection" xml:space="preserve">
+    <value>权限</value>
+  </data>
+  <data name="Settings.Ai" xml:space="preserve">
+    <value>AI</value>
+  </data>
+  <data name="Settings.AiNote" xml:space="preserve">
+    <value>申请会发往你选择的服务商，使用 OpenAI 兼容的对话接口。这一页不受保护：任何使用这台电脑的人都可以修改。</value>
+  </data>
+  <data name="Settings.AiBaseUrl" xml:space="preserve">
+    <value>服务商地址（例如 https://api.openai.com/v1）</value>
+  </data>
+  <data name="Settings.AiModel" xml:space="preserve">
+    <value>模型</value>
+  </data>
+  <data name="Settings.AiApiKey" xml:space="preserve">
+    <value>API key</value>
+  </data>
+  <data name="Settings.AiKeyStored" xml:space="preserve">
+    <value>已保存 API Key。点击输入框可替换；地址不变时，不输入新 Key 即可沿用。</value>
+  </data>
+  <data name="Ai.Test.Button" xml:space="preserve"><value>测试连接</value></data>
+  <data name="Ai.Test.Hint" xml:space="preserve"><value>用当前填写的地址、模型和 Key 发送一条简短请求。不保存设置，不发送你的目标。供应商可能对此请求计费。</value></data>
+  <data name="Ai.Test.Checking" xml:space="preserve"><value>正在测试连接…</value></data>
+  <data name="Ai.Test.Success" xml:space="preserve"><value>连接成功：所选模型已回复。</value></data>
+  <data name="Ai.Test.InvalidAddress" xml:space="preserve"><value>请输入不含账号、密码、查询参数或片段的 HTTPS API 地址。本机地址可使用 HTTP。</value></data>
+  <data name="Ai.Test.MissingModel" xml:space="preserve"><value>请填写要测试的模型。</value></data>
+  <data name="Ai.Test.MissingKey" xml:space="preserve"><value>没有可用的 API Key。请填写后再测试。</value></data>
+  <data name="Ai.Test.KeyForNewAddress" xml:space="preserve"><value>请为新地址重新填写 API Key。已保存的 Key 只用于原地址。</value></data>
+  <data name="Ai.Test.InvalidKeyFormat" xml:space="preserve"><value>API Key 中含有无效字符或空格，请检查粘贴内容。</value></data>
+  <data name="Ai.Test.Redirect" xml:space="preserve"><value>地址返回了重定向（HTTP {0}），请填写最终的 API 地址。</value></data>
+  <data name="Ai.Test.Rejected" xml:space="preserve"><value>供应商拒绝了测试请求（HTTP {0}）。请确认所选模型支持聊天补全接口。</value></data>
+  <data name="Ai.Test.Unauthorized" xml:space="preserve"><value>认证失败（HTTP {0}）。请检查 API Key。</value></data>
+  <data name="Ai.Test.Forbidden" xml:space="preserve"><value>访问被拒绝（HTTP {0}）。请检查 Key 的权限及所选模型的访问资格。</value></data>
+  <data name="Ai.Test.NotFound" xml:space="preserve"><value>找不到 API 接口或模型（HTTP {0}）。请检查地址和模型名称。</value></data>
+  <data name="Ai.Test.RateLimited" xml:space="preserve"><value>请求频率或额度受限（HTTP {0}）。请检查供应商配额或稍后重试。</value></data>
+  <data name="Ai.Test.ServiceError" xml:space="preserve"><value>供应商服务出错（HTTP {0}）。请稍后重试。</value></data>
+  <data name="Ai.Test.HttpError" xml:space="preserve"><value>测试请求失败（HTTP {0}）。请检查供应商配置。</value></data>
+  <data name="Ai.Test.Timeout" xml:space="preserve"><value>连接测试超时。请检查地址，或稍后重试。</value></data>
+  <data name="Ai.Test.DnsError" xml:space="preserve"><value>无法解析 API 主机名。请检查地址和网络连接。</value></data>
+  <data name="Ai.Test.TlsError" xml:space="preserve"><value>无法建立安全连接。请检查 API 地址和证书。</value></data>
+  <data name="Ai.Test.NetworkError" xml:space="preserve"><value>无法连接 API。请检查地址和网络连接。</value></data>
+  <data name="Ai.Test.BadResponse" xml:space="preserve"><value>该接口未返回可用的聊天回复。请检查 API 地址和模型。</value></data>
+  <data name="Settings.AiGoal" xml:space="preserve">
+    <value>你的目标（会加进 AI 的指令里）</value>
+  </data>
+  <data name="Settings.AiCooldown" xml:space="preserve">
+    <value>拒绝后的冷却时间（分钟）</value>
+  </data>
+  <data name="Settings.AiMax" xml:space="preserve">
+    <value>单次批准上限（分钟）</value>
+  </data>
+  <data name="Settings.BadAiNumbers" xml:space="preserve">
+    <value>冷却时间须为 0 到 1440 分钟，单次上限须为 1 到 1440 分钟。</value>
+  </data>
+  <data name="Settings.Other" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>主题</value>
+  </data>
+  <data name="Settings.AutoStart" xml:space="preserve">
+    <value>开机自启</value>
+  </data>
+  <data name="Settings.AutoStartFailed" xml:space="preserve">
+    <value>无法修改开机自启任务：{0}</value>
+  </data>
+  <data name="Settings.Reset" xml:space="preserve">
+    <value>数据重置</value>
+  </data>
+  <data name="Settings.ResetHint" xml:space="preserve">
+    <value>删除全部规则、所有使用记录和所有设置（包括密码）。不需要密码，操作不可撤销。</value>
+  </data>
+  <data name="Settings.ResetButton" xml:space="preserve">
+    <value>清空全部数据并重新开始</value>
+  </data>
+  <data name="Settings.Uninstall" xml:space="preserve">
+    <value>卸载程序</value>
+  </data>
+  <data name="Settings.UninstallHint" xml:space="preserve">
+    <value>移除开机自启任务、删除全部本地数据、退出程序并删除当前 exe 文件。同目录下的其他文件不受影响。不需要密码。</value>
+  </data>
+  <data name="Settings.UninstallButton" xml:space="preserve">
+    <value>卸载并删除全部数据</value>
+  </data>
+
+  <data name="Settings.Accent" xml:space="preserve"><value>强调色</value></data>
+  <data name="Accent.teal" xml:space="preserve"><value>青绿</value></data>
+  <data name="Accent.blue" xml:space="preserve"><value>Windows 蓝</value></data>
+  <data name="Accent.purple" xml:space="preserve"><value>紫色</value></data>
+  <data name="Accent.pink" xml:space="preserve"><value>玫红</value></data>
+  <data name="Accent.red" xml:space="preserve"><value>红色</value></data>
+  <data name="Accent.orange" xml:space="preserve"><value>橙色</value></data>
+  <data name="Accent.gold" xml:space="preserve"><value>金黄</value></data>
+  <data name="Accent.green" xml:space="preserve"><value>草绿</value></data>
+  <data name="Theme.system" xml:space="preserve">
+    <value>跟随系统</value>
+  </data>
+  <data name="Theme.light" xml:space="preserve">
+    <value>浅色</value>
+  </data>
+  <data name="Theme.dark" xml:space="preserve">
+    <value>深色</value>
+  </data>
+
+  <data name="Reset.Title" xml:space="preserve">
+    <value>清空全部数据？</value>
+  </data>
+  <data name="Reset.Message" xml:space="preserve">
+    <value>全部规则、所有使用记录和所有设置都会被删除，之后需要重新配置 Selfpact。</value>
+  </data>
+  <data name="Reset.Confirm" xml:space="preserve">
+    <value>清空全部数据</value>
+  </data>
+
+  <data name="Uninstall.Title" xml:space="preserve">
+    <value>卸载 Selfpact？</value>
+  </data>
+  <data name="Uninstall.Message" xml:space="preserve">
+    <value>将移除开机自启任务、删除全部规则、使用记录和设置，退出程序并卸载/删除 Selfpact。此操作不可撤销。</value>
+  </data>
+  <data name="Uninstall.Confirm" xml:space="preserve">
+    <value>卸载并删除</value>
+  </data>
+
+  <data name="About.Title" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="About.Version" xml:space="preserve">
+    <value>版本 {0}</value>
+  </data>
+  <data name="About.Copyright" xml:space="preserve">
+    <value>Copyright (C) 2026 Avenywx</value>
+  </data>
+  <data name="About.License" xml:space="preserve">
+    <value>许可证：{0}</value>
+  </data>
+  <data name="About.NoWarranty" xml:space="preserve">
+    <value>本程序不提供任何担保。本程序为 GPL-3.0-only 自由软件，你可以在该许可证条款下再分发和修改。</value>
+  </data>
+  <data name="About.Repository" xml:space="preserve">
+    <value>GitHub 项目主页：{0}</value>
+  </data>
+  <data name="About.NoRepository" xml:space="preserve">
+    <value>源码仓库：尚未发布</value>
+  </data>
+
+  <data name="Startup.Failed" xml:space="preserve">
+    <value>Selfpact 无法启动：{0}</value>
+  </data>
+</root>

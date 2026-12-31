@@ -1,0 +1,302 @@
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<!-- Copyright (C) 2026 Avenywx -->
+
+<UserControl x:Class="FiveHourLimit.App.Views.SettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:loc="clr-namespace:FiveHourLimit.App.Localization">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <!--  Authentic Windows 10 Settings layout: flat pure canvas, zero cards, generous vertical rhythm  -->
+        <StackPanel Margin="40,16,40,48" MaxWidth="680" HorizontalAlignment="Left">
+            <TextBlock Text="{loc:Tr Settings.Title}" Style="{StaticResource TitleText}" />
+
+            <!--  Language  -->
+            <TextBlock Text="{loc:Tr Settings.Language}" Style="{StaticResource SectionTitle}" Margin="0,28,0,12" />
+            <TextBlock Text="{loc:Tr Settings.LanguageLabel}" Style="{StaticResource FieldLabel}" />
+            <ComboBox ItemsSource="{Binding Languages}"
+                      ItemTemplate="{StaticResource NamedOption}"
+                      SelectedItem="{Binding Language}"
+                      Width="260"
+                      HorizontalAlignment="Left" />
+
+            <!--  Reminders & OSD  -->
+            <TextBlock Text="{loc:Tr Settings.Reminders}" Style="{StaticResource SectionTitle}" Margin="0,34,0,12" />
+            <TextBlock Text="{loc:Tr Settings.RemindersLabel}" Style="{StaticResource FieldLabel}" />
+            <TextBox Text="{Binding DefaultRemindersText, UpdateSourceTrigger=PropertyChanged}"
+                     Width="260"
+                     HorizontalAlignment="Left" />
+            <TextBlock Text="{loc:Tr Settings.RemindersHint}"
+                       Style="{StaticResource CaptionText}"
+                       TextWrapping="Wrap"
+                       Margin="0,6,0,18" />
+
+            <CheckBox Content="{loc:Tr Settings.OsdEnabled}" IsChecked="{Binding OsdEnabled}" />
+            <CheckBox Content="{loc:Tr Settings.OsdRelativeToWindow}"
+                      IsChecked="{Binding OsdRelativeToWindow}"
+                      Margin="0,12,0,0" />
+            <TextBlock Text="{loc:Tr Settings.OsdHint}"
+                       Style="{StaticResource CaptionText}"
+                       TextWrapping="Wrap"
+                       Margin="0,8,0,16" />
+
+            <Grid MaxWidth="460" HorizontalAlignment="Left">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="140" />
+                    <ColumnDefinition Width="16" />
+                    <ColumnDefinition Width="140" />
+                    <ColumnDefinition Width="16" />
+                    <ColumnDefinition Width="140" />
+                </Grid.ColumnDefinitions>
+                <StackPanel Grid.Column="0">
+                    <TextBlock Text="{loc:Tr Settings.OsdSize}" Style="{StaticResource FieldLabel}" />
+                    <TextBox AutomationProperties.Name="{loc:Tr Settings.OsdSize}"
+                             Text="{Binding OsdFontSize, UpdateSourceTrigger=PropertyChanged}" />
+                </StackPanel>
+                <StackPanel Grid.Column="2">
+                    <TextBlock Text="{loc:Tr Settings.OsdX}" Style="{StaticResource FieldLabel}" />
+                    <TextBox AutomationProperties.Name="{loc:Tr Settings.OsdX}"
+                             Text="{Binding OsdX, UpdateSourceTrigger=PropertyChanged}" />
+                </StackPanel>
+                <StackPanel Grid.Column="4">
+                    <TextBlock Text="{loc:Tr Settings.OsdY}" Style="{StaticResource FieldLabel}" />
+                    <TextBox AutomationProperties.Name="{loc:Tr Settings.OsdY}"
+                             Text="{Binding OsdY, UpdateSourceTrigger=PropertyChanged}" />
+                </StackPanel>
+            </Grid>
+            <StackPanel Orientation="Horizontal" Margin="0,16,0,0">
+                <Button Content="{loc:Tr Common.Save}"
+                        Style="{StaticResource PrimaryButton}"
+                        MinWidth="92"
+                        Command="{Binding SaveRemindersCommand}" />
+                <Button Content="{loc:Tr Settings.OsdPreview}"
+                        Command="{Binding PreviewOsdCommand}"
+                        Margin="10,0,0,0" />
+            </StackPanel>
+            <TextBlock Text="{Binding ReminderMessage}"
+                       Style="{StaticResource MutedText}"
+                       Visibility="{Binding ReminderMessage, Converter={StaticResource StringToVisibility}}"
+                       TextWrapping="Wrap"
+                       Margin="0,8,0,0" />
+
+            <!--  Protection  -->
+            <TextBlock Text="{loc:Tr Settings.Protection}" Style="{StaticResource SectionTitle}" Margin="0,36,0,14" />
+            <ItemsControl ItemsSource="{Binding ProtectionRows}" MaxWidth="560" HorizontalAlignment="Left">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Grid Margin="0,0,0,12">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="220" />
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Text="{Binding Name}"
+                                       FontSize="14"
+                                       TextWrapping="Wrap"
+                                       Margin="0,0,20,0" />
+                            <ComboBox Grid.Column="1"
+                                      ItemsSource="{Binding Levels}"
+                                      ItemTemplate="{StaticResource NamedOption}"
+                                      SelectedItem="{Binding Level}" />
+                        </Grid>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
+            <TextBlock Text="{loc:Tr Protection.Warning}"
+                       Style="{StaticResource ErrorText}"
+                       Margin="0,2,0,12"
+                       Visibility="{Binding ShowsProtectionWarning, Converter={StaticResource BoolToVisibility}}" />
+
+            <StackPanel Orientation="Horizontal" Margin="0,6,0,0">
+                <TextBlock Text="{Binding PasswordStatus}" Style="{StaticResource MutedText}" />
+                <Button Content="{loc:Tr Password.Regenerate}"
+                        Style="{StaticResource LinkButton}"
+                        Command="{Binding RegeneratePasswordCommand}"
+                        Margin="14,0,0,0"
+                        Visibility="{Binding HasPassword, Converter={StaticResource BoolToVisibility}}" />
+            </StackPanel>
+
+            <Button Content="{loc:Tr Protection.Save}"
+                    Style="{StaticResource PrimaryButton}"
+                    MinWidth="112"
+                    Command="{Binding SaveProtectionCommand}"
+                    HorizontalAlignment="Left"
+                    Margin="0,14,0,0" />
+
+            <!--  AI  -->
+            <TextBlock Text="{loc:Tr Settings.Ai}" Style="{StaticResource SectionTitle}" Margin="0,36,0,10" />
+            <StackPanel MaxWidth="560"
+                        HorizontalAlignment="Left"
+                        IsEnabled="{Binding TestAiConnectionCommand.IsRunning, Converter={StaticResource InverseBoolean}}">
+                <TextBlock Text="{loc:Tr Settings.AiNote}"
+                           Style="{StaticResource CaptionText}"
+                           TextWrapping="Wrap"
+                           Margin="0,0,0,16" />
+
+                <TextBlock Text="{loc:Tr Settings.AiBaseUrl}" Style="{StaticResource FieldLabel}" />
+                <TextBox Text="{Binding AiBaseUrl, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,0,14" />
+
+                <TextBlock Text="{loc:Tr Settings.AiModel}" Style="{StaticResource FieldLabel}" />
+                <TextBox Text="{Binding AiModel, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,0,14" />
+
+                <TextBlock Text="{loc:Tr Settings.AiApiKey}" Style="{StaticResource FieldLabel}" />
+                <Grid>
+                    <PasswordBox x:Name="ApiKeyBox"
+                                 AutomationProperties.Name="{loc:Tr Settings.AiApiKey}"
+                                 PasswordChanged="OnApiKeyChanged" />
+                    <TextBlock x:Name="StoredApiKeyPreview"
+                               Text="{Binding ApiKeyPlaceholder}"
+                               IsHitTestVisible="False"
+                               VerticalAlignment="Center"
+                               Foreground="{DynamicResource InkBrush}"
+                               FlowDirection="LeftToRight"
+                               Margin="10,0">
+                        <TextBlock.Style>
+                            <Style TargetType="TextBlock">
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding IsKeyboardFocusWithin, ElementName=ApiKeyBox}" Value="True">
+                                        <Setter Property="Visibility" Value="Collapsed" />
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </TextBlock.Style>
+                    </TextBlock>
+                </Grid>
+                <TextBlock Text="{loc:Tr Settings.AiKeyStored}"
+                           Style="{StaticResource CaptionText}"
+                           TextWrapping="Wrap"
+                           Margin="0,6,0,14"
+                           Visibility="{Binding HasStoredKey, Converter={StaticResource BoolToVisibility}}" />
+
+                <TextBlock Text="{loc:Tr Settings.AiGoal}" Style="{StaticResource FieldLabel}" />
+                <TextBox Style="{StaticResource MultilineTextBox}"
+                         Height="88"
+                         Text="{Binding AiGoal, UpdateSourceTrigger=PropertyChanged}"
+                         Margin="0,0,0,14" />
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="220" />
+                        <ColumnDefinition Width="18" />
+                        <ColumnDefinition Width="220" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Grid.Column="0">
+                        <TextBlock Text="{loc:Tr Settings.AiCooldown}" Style="{StaticResource FieldLabel}" />
+                        <TextBox Text="{Binding AiCooldownText, UpdateSourceTrigger=PropertyChanged}" />
+                    </StackPanel>
+                    <StackPanel Grid.Column="2">
+                        <TextBlock Text="{loc:Tr Settings.AiMax}" Style="{StaticResource FieldLabel}" />
+                        <TextBox Text="{Binding AiMaxText, UpdateSourceTrigger=PropertyChanged}" />
+                    </StackPanel>
+                </Grid>
+
+                <StackPanel Orientation="Horizontal" Margin="0,18,0,0">
+                    <Button Content="{loc:Tr Common.Save}"
+                            Style="{StaticResource PrimaryButton}"
+                            MinWidth="92"
+                            Command="{Binding SaveAiCommand}" />
+                    <Button Content="{loc:Tr Ai.Test.Button}"
+                            Command="{Binding TestAiConnectionCommand}"
+                            ToolTip="{loc:Tr Ai.Test.Hint}"
+                            Margin="10,0,0,0" />
+                </StackPanel>
+                <TextBlock Text="{Binding AiMessage}"
+                           Style="{StaticResource MutedText}"
+                           TextWrapping="Wrap"
+                           AutomationProperties.LiveSetting="Polite"
+                           Visibility="{Binding AiMessage, Converter={StaticResource StringToVisibility}}"
+                           Margin="0,10,0,0" />
+            </StackPanel>
+
+            <!--  Other (appearance, startup, reset, uninstall, about)  -->
+            <TextBlock Text="{loc:Tr Settings.Other}" Style="{StaticResource SectionTitle}" Margin="0,36,0,14" />
+
+            <TextBlock Text="{loc:Tr Settings.Theme}" Style="{StaticResource FieldLabel}" />
+            <ComboBox ItemsSource="{Binding Themes}"
+                      ItemTemplate="{StaticResource NamedOption}"
+                      SelectedItem="{Binding Theme}"
+                      Width="260"
+                      HorizontalAlignment="Left" />
+
+            <!--  Authentic Win10 square color swatch grid (single row)  -->
+            <TextBlock Text="{loc:Tr Settings.Accent}" Style="{StaticResource FieldLabel}" Margin="0,20,0,8" />
+            <ListBox ItemsSource="{Binding Accents}"
+                     SelectedItem="{Binding Accent}"
+                     ItemContainerStyle="{StaticResource AccentSwatchItem}"
+                     AutomationProperties.Name="{loc:Tr Settings.Accent}"
+                     Background="Transparent"
+                     BorderThickness="0"
+                     Padding="0"
+                     HorizontalAlignment="Left"
+                     ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                     ScrollViewer.VerticalScrollBarVisibility="Disabled">
+                <ListBox.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <WrapPanel Orientation="Horizontal" MaxWidth="400" />
+                    </ItemsPanelTemplate>
+                </ListBox.ItemsPanel>
+            </ListBox>
+
+            <TextBlock Text="{loc:Tr Settings.AutoStart}" Style="{StaticResource FieldLabel}" Margin="0,22,0,8" />
+            <ToggleButton Style="{StaticResource Switch}"
+                          IsChecked="{Binding AutoStart}"
+                          HorizontalAlignment="Left" />
+            <TextBlock Text="{Binding OtherMessage}"
+                       Style="{StaticResource ErrorText}"
+                       Margin="0,8,0,0"
+                       Visibility="{Binding OtherMessage, Converter={StaticResource StringToVisibility}}" />
+
+            <Border Style="{StaticResource Divider}" Width="560" HorizontalAlignment="Left" />
+
+            <TextBlock Text="{loc:Tr Settings.Reset}" Style="{StaticResource SettingLabel}" />
+            <TextBlock Text="{loc:Tr Settings.ResetHint}"
+                       Style="{StaticResource CaptionText}"
+                       TextWrapping="Wrap"
+                       MaxWidth="560"
+                       HorizontalAlignment="Left"
+                       Margin="0,4,0,10" />
+            <Button Content="{loc:Tr Settings.ResetButton}"
+                    Style="{StaticResource DangerOutlineButton}"
+                    Command="{Binding ResetDataCommand}"
+                    HorizontalAlignment="Left" />
+
+            <TextBlock Text="{loc:Tr Settings.Uninstall}" Style="{StaticResource SettingLabel}" Margin="0,22,0,0" />
+            <TextBlock Text="{loc:Tr Settings.UninstallHint}"
+                       Style="{StaticResource CaptionText}"
+                       TextWrapping="Wrap"
+                       MaxWidth="560"
+                       HorizontalAlignment="Left"
+                       Margin="0,4,0,10" />
+            <Button Content="{loc:Tr Settings.UninstallButton}"
+                    Style="{StaticResource DangerOutlineButton}"
+                    Command="{Binding UninstallCommand}"
+                    HorizontalAlignment="Left" />
+
+            <Border Style="{StaticResource Divider}" Width="560" HorizontalAlignment="Left" />
+
+            <TextBlock Text="{loc:Tr About.Title}" Style="{StaticResource SettingLabel}" Margin="0,0,0,6" />
+            <TextBlock Text="{Binding VersionText}" Style="{StaticResource MutedText}" />
+            <TextBlock Text="{Binding CopyrightText}" Style="{StaticResource MutedText}" Margin="0,2,0,0" />
+            <TextBlock Text="{Binding LicenseText}" Style="{StaticResource MutedText}" Margin="0,2,0,0" />
+            <TextBlock Text="{Binding NoWarrantyText}" Style="{StaticResource CaptionText}" TextWrapping="Wrap" MaxWidth="560" HorizontalAlignment="Left" Margin="0,4,0,0" />
+            <Button Content="{Binding RepositoryText}"
+                    Style="{StaticResource LinkButton}"
+                    Command="{Binding OpenRepositoryCommand}"
+                    ToolTip="{Binding RepositoryUrl}"
+                    HorizontalAlignment="Left"
+                    Margin="0,4,0,10"
+                    Visibility="{Binding HasRepository, Converter={StaticResource BoolToVisibility}}" />
+            <TextBlock Text="{Binding RepositoryText}"
+                       Style="{StaticResource MutedText}"
+                       TextWrapping="Wrap"
+                       Margin="0,4,0,10"
+                       Visibility="{Binding HasRepository, Converter={StaticResource InverseBoolToVisibility}}" />
+            <TextBox Text="{Binding ThirdPartyNotices, Mode=OneWay}"
+                     IsReadOnly="True"
+                     Style="{StaticResource MultilineTextBox}"
+                     FontSize="12"
+                     Height="150"
+                     Width="560"
+                     HorizontalAlignment="Left" />
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

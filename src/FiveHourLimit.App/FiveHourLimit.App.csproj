@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <!-- Off on purpose: WPF and Windows Forms both define types such as Application and Button. -->
+    <ImplicitUsings>disable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>Selfpact</AssemblyName>
+    <RootNamespace>FiveHourLimit.App</RootNamespace>
+    <!-- Debug builds start without elevation so they can be run from a normal terminal. -->
+    <ApplicationManifest Condition="'$(Configuration)' == 'Release'">app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <Product>Selfpact</Product>
+    <AssemblyTitle>Selfpact</AssemblyTitle>
+    <Description>Voluntary screen-time limit tool for Windows</Description>
+    <Company>Avenywx</Company>
+    <Version>1.0.0</Version>
+    <Copyright>Copyright (C) 2026 Avenywx</Copyright>
+    <PackageLicenseExpression>GPL-3.0-only</PackageLicenseExpression>
+    <SatelliteResourceLanguages>en;zh-CN</SatelliteResourceLanguages>
+    <!--  WFO0003: the DPI settings in app.manifest are WPF's; Windows Forms is only used for the tray icon.  -->
+    <NoWarn>$(NoWarn);WFO0003</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FiveHourLimit.Core\FiveHourLimit.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\app.ico" />
+    <EmbeddedResource Include="Resources\ThirdPartyNotices.txt" />
+  </ItemGroup>
+
+</Project>

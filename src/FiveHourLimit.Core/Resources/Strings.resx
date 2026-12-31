@@ -1,0 +1,649 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<!-- Copyright (C) 2026 Avenywx -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <data name="Common.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Common.Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Common.Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Common.Remove" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="Common.Select" xml:space="preserve">
+    <value>Select</value>
+  </data>
+  <data name="Common.Saved" xml:space="preserve">
+    <value>Saved.</value>
+  </data>
+  <data name="Switch.On" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="Switch.Off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+
+  <data name="Nav.Rules" xml:space="preserve">
+    <value>Rules</value>
+  </data>
+  <data name="Nav.Settings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="Tray.Open" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="Tray.Exit" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+
+  <data name="Duration.Minutes" xml:space="preserve">
+    <value>{0} min</value>
+  </data>
+  <data name="Duration.Hours" xml:space="preserve">
+    <value>{0} h</value>
+  </data>
+  <data name="Duration.HoursMinutes" xml:space="preserve">
+    <value>{0} h {1} min</value>
+  </data>
+
+  <data name="RuleType.sliding-window" xml:space="preserve">
+    <value>Sliding window</value>
+  </data>
+  <data name="RuleType.fixed-slot" xml:space="preserve">
+    <value>Fixed slots</value>
+  </data>
+  <data name="RuleType.block-period" xml:space="preserve">
+    <value>Blocked period</value>
+  </data>
+  <data name="RuleType.daily-cap" xml:space="preserve">
+    <value>Daily cap</value>
+  </data>
+
+  <data name="Param.SlidingWindow" xml:space="preserve">
+    <value>any {0} window, {1} max</value>
+  </data>
+  <data name="Param.FixedSlot" xml:space="preserve">
+    <value>{0} slots from {1}, {2} max each</value>
+  </data>
+  <data name="Param.BlockPeriod" xml:space="preserve">
+    <value>blocked {0}–{1}</value>
+  </data>
+  <data name="Param.DailyCap" xml:space="preserve">
+    <value>{0} per day</value>
+  </data>
+
+  <data name="Field.windowMinutes" xml:space="preserve">
+    <value>Window length</value>
+  </data>
+  <data name="Field.quotaMinutes" xml:space="preserve">
+    <value>Quota</value>
+  </data>
+  <data name="Field.slotMinutes" xml:space="preserve">
+    <value>Slot length</value>
+  </data>
+  <data name="Field.alignMinute" xml:space="preserve">
+    <value>Slots start at</value>
+  </data>
+  <data name="Field.startMinute" xml:space="preserve">
+    <value>From</value>
+  </data>
+  <data name="Field.endMinute" xml:space="preserve">
+    <value>Until</value>
+  </data>
+
+  <data name="Validation.NoApps" xml:space="preserve">
+    <value>Choose at least one application.</value>
+  </data>
+  <data name="Validation.BadApp" xml:space="preserve">
+    <value>"{0}" is not a valid executable file name.</value>
+  </data>
+  <data name="Validation.DuplicateApps" xml:space="preserve">
+    <value>The same application is listed twice.</value>
+  </data>
+  <data name="Validation.UnknownType" xml:space="preserve">
+    <value>Unknown rule type "{0}".</value>
+  </data>
+  <data name="Validation.ParameterRange" xml:space="preserve">
+    <value>Parameter "{0}" must be between {1} and {2}.</value>
+  </data>
+  <data name="Validation.ReminderRange" xml:space="preserve">
+    <value>Reminder lead time {0} must be between 1 and 1440 minutes.</value>
+  </data>
+  <data name="Validation.SlidingWindowQuota" xml:space="preserve">
+    <value>The quota must be shorter than the window.</value>
+  </data>
+  <data name="Validation.FixedSlotQuota" xml:space="preserve">
+    <value>The quota cannot be longer than a slot.</value>
+  </data>
+  <data name="Validation.BlockPeriodEqual" xml:space="preserve">
+    <value>The start and end times must differ.</value>
+  </data>
+
+  <data name="Rules.Title" xml:space="preserve">
+    <value>Rules</value>
+  </data>
+  <data name="Rules.Summary" xml:space="preserve">
+    <value>{0} rules, {1} active</value>
+  </data>
+  <data name="Rules.Add" xml:space="preserve">
+    <value>Add rule</value>
+  </data>
+  <data name="Rules.ColumnApp" xml:space="preserve">
+    <value>Application</value>
+  </data>
+  <data name="Rules.ColumnRule" xml:space="preserve">
+    <value>Rule</value>
+  </data>
+  <data name="Rules.ColumnUsage" xml:space="preserve">
+    <value>Usage</value>
+  </data>
+  <data name="Rules.ColumnNext" xml:space="preserve">
+    <value>Next available</value>
+  </data>
+  <data name="Rules.ColumnStatus" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Rules.Delay" xml:space="preserve">
+    <value>Delay</value>
+  </data>
+  <data name="Rules.Edit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="Rules.Pause" xml:space="preserve">
+    <value>Pause</value>
+  </data>
+  <data name="Rules.Resume" xml:space="preserve">
+    <value>Resume</value>
+  </data>
+  <data name="Rules.ResetUsage" xml:space="preserve">
+    <value>Reset usage</value>
+  </data>
+  <data name="Rules.ResetUsageHint" xml:space="preserve">
+    <value>Start this rule's quota over without changing other rules or deleting usage history.</value>
+  </data>
+  <data name="Rules.SlidingTimelineHint" xml:space="preserve">
+    <value>Left: {0} ago. Right: now. Filled segments show foreground usage.</value>
+  </data>
+  <data name="Rules.Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Rules.Usage" xml:space="preserve">
+    <value>{0} used, {1} left</value>
+  </data>
+  <data name="Rules.Now" xml:space="preserve">
+    <value>Now</value>
+  </data>
+  <data name="Rules.EmptyTitle" xml:space="preserve">
+    <value>No rules yet</value>
+  </data>
+  <data name="Rules.EmptyText" xml:space="preserve">
+    <value>Add a rule and Selfpact starts counting the time that application spends in the foreground.</value>
+  </data>
+
+  <data name="Status.Paused" xml:space="preserve">
+    <value>Paused</value>
+  </data>
+  <data name="Status.Delay" xml:space="preserve">
+    <value>Delay, {0} left</value>
+  </data>
+  <data name="Status.Exhausted" xml:space="preserve">
+    <value>Quota used up</value>
+  </data>
+  <data name="Status.Blocked" xml:space="preserve">
+    <value>Blocked period</value>
+  </data>
+  <data name="Status.Active" xml:space="preserve">
+    <value>Active</value>
+  </data>
+
+  <data name="Reminder.Quota" xml:space="preserve">
+    <value>{0}: {1} min of quota left</value>
+  </data>
+  <data name="Reminder.Block" xml:space="preserve">
+    <value>{0}: blocked period starts in {1} min</value>
+  </data>
+  <data name="Kill.Quota" xml:space="preserve">
+    <value>quota used up, the app was ended</value>
+  </data>
+  <data name="Kill.Blocked" xml:space="preserve">
+    <value>blocked period, the app was ended</value>
+  </data>
+
+  <data name="Editor.AddTitle" xml:space="preserve">
+    <value>Add rule</value>
+  </data>
+  <data name="Editor.EditTitle" xml:space="preserve">
+    <value>Edit rule</value>
+  </data>
+  <data name="Editor.Apps" xml:space="preserve">
+    <value>Applications</value>
+  </data>
+  <data name="Editor.NoApps" xml:space="preserve">
+    <value>No application chosen yet.</value>
+  </data>
+  <data name="Editor.PickRunning" xml:space="preserve">
+    <value>Choose from running programs</value>
+  </data>
+  <data name="Editor.Browse" xml:space="preserve">
+    <value>Browse for an .exe</value>
+  </data>
+  <data name="Editor.Type" xml:space="preserve">
+    <value>Rule type</value>
+  </data>
+  <data name="Editor.Reminders" xml:space="preserve">
+    <value>Remind me</value>
+  </data>
+  <data name="Editor.RemindersHint" xml:space="preserve">
+    <value>Minutes before the quota runs out or the blocked period starts, separated by commas. Leave empty for no reminder.</value>
+  </data>
+  <data name="Editor.BadValue" xml:space="preserve">
+    <value>"{0}" is not a valid value.</value>
+  </data>
+  <data name="Editor.BadReminder" xml:space="preserve">
+    <value>"{0}" is not a whole number of minutes.</value>
+  </data>
+  <data name="Editor.FileFilter" xml:space="preserve">
+    <value>Applications (*.exe)|*.exe</value>
+  </data>
+
+  <data name="Picker.Title" xml:space="preserve">
+    <value>Running programs</value>
+  </data>
+  <data name="Picker.Search" xml:space="preserve">
+    <value>Search by .exe name or window title</value>
+  </data>
+  <data name="Picker.NoVisibleWindow" xml:space="preserve">
+    <value>No visible window</value>
+  </data>
+  <data name="Picker.ChooseApp" xml:space="preserve">
+    <value>Which application is the delay for?</value>
+  </data>
+
+  <data name="Delete.Title" xml:space="preserve">
+    <value>Delete this rule?</value>
+  </data>
+  <data name="Delete.Message" xml:space="preserve">
+    <value>The rule for {0} will be removed. Usage records are kept.</value>
+  </data>
+
+  <data name="Delay.ChooseTitle" xml:space="preserve">
+    <value>Request a delay</value>
+  </data>
+  <data name="Delay.Minutes" xml:space="preserve">
+    <value>How long</value>
+  </data>
+  <data name="Delay.GrantedTitle" xml:space="preserve">
+    <value>Delay granted</value>
+  </data>
+  <data name="Delay.Granted" xml:space="preserve">
+    <value>{0} can be used for {1} more minutes without counting toward any of its limits.</value>
+  </data>
+
+  <data name="Protection.PasswordTitle" xml:space="preserve">
+    <value>Password required</value>
+  </data>
+  <data name="Protection.AiTitle" xml:space="preserve">
+    <value>AI review</value>
+  </data>
+  <data name="Protection.AboutTo" xml:space="preserve">
+    <value>You are about to</value>
+  </data>
+  <data name="Protection.Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="Protection.Reason" xml:space="preserve">
+    <value>Why do you need this?</value>
+  </data>
+  <data name="Protection.Reviewing" xml:space="preserve">
+    <value>Waiting for the AI…</value>
+  </data>
+  <data name="Protection.Submit" xml:space="preserve">
+    <value>Send for review</value>
+  </data>
+  <data name="Protection.WrongPassword" xml:space="preserve">
+    <value>That password is not correct.</value>
+  </data>
+  <data name="Protection.Failed" xml:space="preserve">
+    <value>The check could not be completed: {0}</value>
+  </data>
+  <data name="Protection.Warning" xml:space="preserve">
+    <value>With this setting unprotected, everything else can be switched off at any time.</value>
+  </data>
+  <data name="Protection.Save" xml:space="preserve">
+    <value>Save protection</value>
+  </data>
+  <data name="Protection.PasswordSet" xml:space="preserve">
+    <value>A password is set.</value>
+  </data>
+  <data name="Protection.PasswordNotSet" xml:space="preserve">
+    <value>No password is set.</value>
+  </data>
+  <data name="Protection.SavedTitle" xml:space="preserve">
+    <value>Protection saved</value>
+  </data>
+  <data name="Protection.Saved" xml:space="preserve">
+    <value>The protection settings are in effect.</value>
+  </data>
+  <data name="Protection.Cooldown" xml:space="preserve">
+    <value>The AI denied the last request. Try again in {0}.</value>
+  </data>
+  <data name="Protection.Denied" xml:space="preserve">
+    <value>The request was denied.</value>
+  </data>
+
+  <data name="Password.Title" xml:space="preserve">
+    <value>Save your password</value>
+  </data>
+  <data name="Password.Hint" xml:space="preserve">
+    <value>This password is shown only once. It is the only way to pass password-protected operations and it cannot be recovered. Store it somewhere safe before closing.</value>
+  </data>
+  <data name="Password.Copy" xml:space="preserve">
+    <value>Copy</value>
+  </data>
+  <data name="Password.Copied" xml:space="preserve">
+    <value>Copied</value>
+  </data>
+  <data name="Password.Saved" xml:space="preserve">
+    <value>I have saved this password</value>
+  </data>
+  <data name="Password.Regenerate" xml:space="preserve">
+    <value>Generate a new one</value>
+  </data>
+  <data name="Password.RegeneratePrompt" xml:space="preserve">
+    <value>enter the current password to generate a new one</value>
+  </data>
+
+  <data name="Action.RequestDelay" xml:space="preserve">
+    <value>Request a delay</value>
+  </data>
+  <data name="Action.TogglePause" xml:space="preserve">
+    <value>Pause a rule</value>
+  </data>
+  <data name="Action.ResetUsage" xml:space="preserve">
+    <value>Reset a rule's usage</value>
+  </data>
+  <data name="Action.EditRules" xml:space="preserve">
+    <value>Add, edit or delete rules</value>
+  </data>
+  <data name="Action.ExitApp" xml:space="preserve">
+    <value>Exit the application</value>
+  </data>
+  <data name="Action.EditProtection" xml:space="preserve">
+    <value>Change protection settings</value>
+  </data>
+
+  <data name="Level.None" xml:space="preserve">
+    <value>No protection</value>
+  </data>
+  <data name="Level.Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="Level.AiReview" xml:space="preserve">
+    <value>AI review</value>
+  </data>
+
+  <data name="Ai.AddRule" xml:space="preserve">
+    <value>add a new limit: {0}</value>
+  </data>
+  <data name="Ai.EditRule" xml:space="preserve">
+    <value>change a limit: {0}</value>
+  </data>
+  <data name="Ai.ResetUsage" xml:space="preserve">
+    <value>reset the spent quota of this single rule, making its full quota available again: {0}</value>
+  </data>
+  <data name="Ai.DeleteRule" xml:space="preserve">
+    <value>delete a limit: {0}</value>
+  </data>
+  <data name="Ai.Pause" xml:space="preserve">
+    <value>pause the limit on {0}</value>
+  </data>
+  <data name="Ai.Resume" xml:space="preserve">
+    <value>resume the limit on {0}</value>
+  </data>
+  <data name="Ai.Delay" xml:space="preserve">
+    <value>get extra time for {0}, bypassing the limit: {1}</value>
+  </data>
+  <data name="Ai.Exit" xml:space="preserve">
+    <value>quit the application, which stops every limit until it is started again</value>
+  </data>
+  <data name="Ai.EditProtection" xml:space="preserve">
+    <value>change which operations are protected and how</value>
+  </data>
+  <data name="Ai.Error.NotConfigured" xml:space="preserve">
+    <value>AI review is not configured (base URL, model and API key are required).</value>
+  </data>
+  <data name="Ai.Error.Http" xml:space="preserve">
+    <value>The AI provider returned HTTP {0}: {1}</value>
+  </data>
+  <data name="Ai.Error.BadResponse" xml:space="preserve">
+    <value>The AI provider returned an unexpected response.</value>
+  </data>
+  <data name="Ai.Error.Parse" xml:space="preserve">
+    <value>The AI reply could not be parsed, so the request was denied.</value>
+  </data>
+  <data name="Ai.Error.Timeout" xml:space="preserve">
+    <value>The AI provider did not answer in time.</value>
+  </data>
+  <data name="Ai.Error.Network" xml:space="preserve">
+    <value>Could not reach the AI provider: {0}</value>
+  </data>
+  <data name="Ai.Error.Unexpected" xml:space="preserve">
+    <value>The AI review failed: {0}</value>
+  </data>
+
+  <data name="Settings.Title" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="Settings.Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="Settings.OsdEnabled" xml:space="preserve">
+    <value>Show in-game reminders (OSD)</value>
+  </data>
+  <data name="Settings.OsdRelativeToWindow" xml:space="preserve">
+    <value>Position within the application window</value>
+  </data>
+  <data name="Settings.OsdHint" xml:space="preserve">
+    <value>By default, positions are relative to the display. Move Settings to the display you play on before previewing. Window-relative positions depend on the window size. Use windowed or borderless mode.</value>
+  </data>
+  <data name="Settings.OsdSize" xml:space="preserve">
+    <value>Text size</value>
+  </data>
+  <data name="Settings.OsdX" xml:space="preserve">
+    <value>Horizontal position (%)</value>
+  </data>
+  <data name="Settings.OsdY" xml:space="preserve">
+    <value>Vertical position (%)</value>
+  </data>
+  <data name="Settings.OsdPreview" xml:space="preserve">
+    <value>Preview OSD</value>
+  </data>
+  <data name="Settings.OsdInvalid" xml:space="preserve">
+    <value>Enter a text size from {0} to {1} and positions from 0 to 100.</value>
+  </data>
+  <data name="Settings.LanguageLabel" xml:space="preserve">
+    <value>Interface language</value>
+  </data>
+  <data name="Settings.Reminders" xml:space="preserve">
+    <value>Reminders</value>
+  </data>
+  <data name="Settings.RemindersLabel" xml:space="preserve">
+    <value>Default lead times for new rules</value>
+  </data>
+  <data name="Settings.RemindersHint" xml:space="preserve">
+    <value>Minutes before the quota runs out or the blocked period starts, separated by commas.</value>
+  </data>
+  <data name="Settings.BadReminders" xml:space="preserve">
+    <value>Enter whole minutes between 1 and 1440, separated by commas.</value>
+  </data>
+  <data name="Settings.Protection" xml:space="preserve">
+    <value>Protection</value>
+  </data>
+  <data name="Settings.Ai" xml:space="preserve">
+    <value>AI</value>
+  </data>
+  <data name="Settings.AiNote" xml:space="preserve">
+    <value>Requests are sent to the provider you choose, using an OpenAI-compatible chat API. This page is not protected: anyone at this computer can change it.</value>
+  </data>
+  <data name="Settings.AiBaseUrl" xml:space="preserve">
+    <value>Base URL (for example https://api.openai.com/v1)</value>
+  </data>
+  <data name="Settings.AiModel" xml:space="preserve">
+    <value>Model</value>
+  </data>
+  <data name="Settings.AiApiKey" xml:space="preserve">
+    <value>API key</value>
+  </data>
+  <data name="Settings.AiKeyStored" xml:space="preserve">
+    <value>A key is saved. Click to enter a replacement, or leave it unchanged to use the saved key at the same address.</value>
+  </data>
+  <data name="Ai.Test.Button" xml:space="preserve"><value>Test connection</value></data>
+  <data name="Ai.Test.Hint" xml:space="preserve"><value>Sends a short test request using the address, model and key shown here. Does not save changes or send your goal. The provider may charge for the request.</value></data>
+  <data name="Ai.Test.Checking" xml:space="preserve"><value>Testing the connection…</value></data>
+  <data name="Ai.Test.Success" xml:space="preserve"><value>Connection successful. The selected model replied.</value></data>
+  <data name="Ai.Test.InvalidAddress" xml:space="preserve"><value>Enter an HTTPS API address without a username, password, query or fragment. Localhost may use HTTP.</value></data>
+  <data name="Ai.Test.MissingModel" xml:space="preserve"><value>Enter a model to test.</value></data>
+  <data name="Ai.Test.MissingKey" xml:space="preserve"><value>No usable API key. Enter your key to test the connection.</value></data>
+  <data name="Ai.Test.KeyForNewAddress" xml:space="preserve"><value>Enter an API key for the new address. The saved key is only used with its saved address.</value></data>
+  <data name="Ai.Test.InvalidKeyFormat" xml:space="preserve"><value>The API key contains invalid characters or spaces. Check the pasted key.</value></data>
+  <data name="Ai.Test.Redirect" xml:space="preserve"><value>The address returned a redirect (HTTP {0}). Enter the final API address.</value></data>
+  <data name="Ai.Test.Rejected" xml:space="preserve"><value>The provider rejected the test request (HTTP {0}). Check that the model supports the chat completions API.</value></data>
+  <data name="Ai.Test.Unauthorized" xml:space="preserve"><value>Authentication failed (HTTP {0}). Check the API key.</value></data>
+  <data name="Ai.Test.Forbidden" xml:space="preserve"><value>Access denied (HTTP {0}). Check the key's permissions and access to the model.</value></data>
+  <data name="Ai.Test.NotFound" xml:space="preserve"><value>API endpoint or model not found (HTTP {0}). Check the address and model name.</value></data>
+  <data name="Ai.Test.RateLimited" xml:space="preserve"><value>Rate or quota limit reached (HTTP {0}). Check your provider's limits or try later.</value></data>
+  <data name="Ai.Test.ServiceError" xml:space="preserve"><value>The provider returned a server error (HTTP {0}). Try again later.</value></data>
+  <data name="Ai.Test.HttpError" xml:space="preserve"><value>The test request failed (HTTP {0}). Check the provider's settings.</value></data>
+  <data name="Ai.Test.Timeout" xml:space="preserve"><value>The test timed out. Check the address or try again later.</value></data>
+  <data name="Ai.Test.DnsError" xml:space="preserve"><value>Could not resolve the API hostname. Check the address and network connection.</value></data>
+  <data name="Ai.Test.TlsError" xml:space="preserve"><value>Could not establish a secure connection. Check the API address and certificate.</value></data>
+  <data name="Ai.Test.NetworkError" xml:space="preserve"><value>Could not reach the API. Check the address and network connection.</value></data>
+  <data name="Ai.Test.BadResponse" xml:space="preserve"><value>The endpoint did not return a usable chat reply. Check the API address and model.</value></data>
+  <data name="Settings.AiGoal" xml:space="preserve">
+    <value>Your goal (added to the AI's instructions)</value>
+  </data>
+  <data name="Settings.AiCooldown" xml:space="preserve">
+    <value>Cooldown after a denial (minutes)</value>
+  </data>
+  <data name="Settings.AiMax" xml:space="preserve">
+    <value>Maximum minutes per approval</value>
+  </data>
+  <data name="Settings.BadAiNumbers" xml:space="preserve">
+    <value>The cooldown must be 0 to 1440 minutes and the maximum 1 to 1440 minutes.</value>
+  </data>
+  <data name="Settings.Other" xml:space="preserve">
+    <value>Other</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>Theme</value>
+  </data>
+  <data name="Settings.AutoStart" xml:space="preserve">
+    <value>Start when I sign in</value>
+  </data>
+  <data name="Settings.AutoStartFailed" xml:space="preserve">
+    <value>Could not change the startup task: {0}</value>
+  </data>
+  <data name="Settings.Reset" xml:space="preserve">
+    <value>Reset all data</value>
+  </data>
+  <data name="Settings.ResetHint" xml:space="preserve">
+    <value>Deletes every rule, all usage records and all settings, including the password. No password is needed. This cannot be undone.</value>
+  </data>
+  <data name="Settings.ResetButton" xml:space="preserve">
+    <value>Delete everything and start over</value>
+  </data>
+  <data name="Settings.Uninstall" xml:space="preserve">
+    <value>Uninstall</value>
+  </data>
+  <data name="Settings.UninstallHint" xml:space="preserve">
+    <value>Removes the startup task, deletes all local data, exits the app, and deletes this executable. Other files in the same folder are left untouched. No password is needed.</value>
+  </data>
+  <data name="Settings.UninstallButton" xml:space="preserve">
+    <value>Uninstall and delete all data</value>
+  </data>
+
+  <data name="Settings.Accent" xml:space="preserve"><value>Accent color</value></data>
+  <data name="Accent.teal" xml:space="preserve"><value>Teal</value></data>
+  <data name="Accent.blue" xml:space="preserve"><value>Windows blue</value></data>
+  <data name="Accent.purple" xml:space="preserve"><value>Purple</value></data>
+  <data name="Accent.pink" xml:space="preserve"><value>Magenta</value></data>
+  <data name="Accent.red" xml:space="preserve"><value>Red</value></data>
+  <data name="Accent.orange" xml:space="preserve"><value>Orange</value></data>
+  <data name="Accent.gold" xml:space="preserve"><value>Gold</value></data>
+  <data name="Accent.green" xml:space="preserve"><value>Green</value></data>
+  <data name="Theme.system" xml:space="preserve">
+    <value>Match Windows</value>
+  </data>
+  <data name="Theme.light" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="Theme.dark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+
+  <data name="Reset.Title" xml:space="preserve">
+    <value>Delete all data?</value>
+  </data>
+  <data name="Reset.Message" xml:space="preserve">
+    <value>Every rule, all usage records and all settings will be deleted. You will need to set up Selfpact again.</value>
+  </data>
+  <data name="Reset.Confirm" xml:space="preserve">
+    <value>Delete everything</value>
+  </data>
+
+  <data name="Uninstall.Title" xml:space="preserve">
+    <value>Uninstall Selfpact?</value>
+  </data>
+  <data name="Uninstall.Message" xml:space="preserve">
+    <value>This removes the startup task, deletes all rules, usage records and settings, exits Selfpact, and removes the application. This cannot be undone.</value>
+  </data>
+  <data name="Uninstall.Confirm" xml:space="preserve">
+    <value>Uninstall and delete</value>
+  </data>
+
+  <data name="About.Title" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="About.Version" xml:space="preserve">
+    <value>Version {0}</value>
+  </data>
+  <data name="About.Copyright" xml:space="preserve">
+    <value>Copyright (C) 2026 Avenywx</value>
+  </data>
+  <data name="About.License" xml:space="preserve">
+    <value>License: {0}</value>
+  </data>
+  <data name="About.NoWarranty" xml:space="preserve">
+    <value>This program comes with ABSOLUTELY NO WARRANTY. It is free software licensed under GPL-3.0-only; you may redistribute and modify it under the terms of that license.</value>
+  </data>
+  <data name="About.Repository" xml:space="preserve">
+    <value>GitHub: {0}</value>
+  </data>
+  <data name="About.NoRepository" xml:space="preserve">
+    <value>Source repository: not published yet</value>
+  </data>
+
+  <data name="Startup.Failed" xml:space="preserve">
+    <value>Selfpact could not start: {0}</value>
+  </data>
+</root>
